@@ -1,4 +1,5 @@
 .env
+**/data/*.sqlite*
 **/data/database.db*
 **/data/tmp/
 
