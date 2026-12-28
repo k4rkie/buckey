@@ -1,0 +1,13 @@
+services:
+  filebrowser:
+    image: ghcr.io/gtsteffaniak/filebrowser:stable
+    container_name: file_browser
+    volumes:
+      - /home/${USER}/files:/srv
+      - ./data:/home/filebrowser/data
+    ports:
+      - "${TAILSCALE_IP}:8090:80"
+    restart: unless-stopped
+    user: "1000:1000"
+    environment:
+      - FILEBROWSER_CONFIG=/home/filebrowser/data/config.yaml
