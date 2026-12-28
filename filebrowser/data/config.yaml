@@ -1,5 +1,7 @@
-server:
+http:
   port: 80
+
+server:
   database: 
     path: "/home/filebrowser/data/filebrowser.sqlite"
   cacheDir: "/home/filebrowser/data/tmp"
