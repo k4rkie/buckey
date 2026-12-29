@@ -2,7 +2,7 @@ services:
   syncthing:
     image: syncthing/syncthing:latest
     container_name: syncthing
-    hostname: server-syncthing
+    hostname: buckey-st
     environment:
       - PUID=1000
       - PGID=1000
