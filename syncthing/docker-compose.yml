@@ -10,7 +10,7 @@ services:
       - ./syncthing-config:/var/syncthing
       - /home/${USER}/files/synced:/srv/cloud/synced-files
     ports:
-      - "${TAILSCALE_IP}:8384:8384"
-      - "${TAILSCALE_IP}:22000:22000/tcp"
-      - "${TAILSCALE_IP}:22000:22000/udp"
+      - "127.0.0.1:8384:8384"
+      - "127.0.0.1:22000:22000/tcp"
+      - "127.0.0.1:22000:22000/udp"
     restart: unless-stopped

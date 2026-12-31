@@ -6,8 +6,8 @@ services:
       - /home/${USER}/files:/srv
       - ./data:/home/filebrowser/data
     ports:
-      - "${TAILSCALE_IP}:8090:80"
-    restart: unless-stopped
+      - "127.0.0.1:8090:80"
     user: "1000:1000"
     environment:
       - FILEBROWSER_CONFIG=/home/filebrowser/data/config.yaml
+    restart: unless-stopped
